@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium wedding photography &amp; event planning services for all cultures and religions. Haldi, Mehndi, Sangeet, Christian, Muslim, Sikh, Buddhist weddings and more.">
+    <meta name="keywords" content="wedding photography, event planning, haldi, mehndi, sangeet, christian wedding, muslim nikah, sikh wedding, buddhist wedding, destination wedding, birthday, engagement">
+    <meta property="og:title" content="Eternal Moments — Premium Wedding &amp; Event Services">
+    <meta property="og:description" content="Capturing love stories across every culture. Premium wedding photography &amp; event planning.">
+    <meta property="og:type" content="website">
+    <title>Eternal Moments — Premium Wedding &amp; Event Services</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS (Animate On Scroll) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ======================== PRELOADER ======================== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="rings">
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+            </div>
+            <p class="preloader-text">Eternal Moments</p>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================== PARTICLE CANVAS ======================== -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- ======================== NAVIGATION ======================== -->
+    <nav id="main-nav" class="glass-nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-heart"></i></span>
+                <span class="logo-text">Eternal<span class="logo-highlight">Moments</span></span>
+            </a>
+            <button id="nav-toggle" class="hamburger" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul id="nav-menu" class="nav-links">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO SECTION ======================== -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle" data-aos="fade-down" data-aos-delay="300">
+                <span class="subtitle-line"></span>
+                Crafting Timeless Memories
+                <span class="subtitle-line"></span>
+            </p>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="500">
+                Every Love Story <br>
+                <span class="gradient-text" id="typewriter-text"></span>
+            </h1>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="700">
+                Premium wedding photography &amp; event planning for every culture, every tradition, every beautiful moment.
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="900">
+                <a href="#collections" id="hero-cta-primary" class="btn btn-primary magnetic-btn">
+                    <span>View Collections</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" id="hero-cta-secondary" class="btn btn-outline magnetic-btn">
+                    <span>Book a Session</span>
+                    <i class="fas fa-calendar-check"></i>
+                </a>
+            </div>
+            <div class="hero-scroll-indicator" data-aos="fade-up" data-aos-delay="1100">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <p>Scroll to Explore</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== ABOUT SECTION ======================== -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle"><span class="subtitle-icon"><i class="fas fa-heart"></i></span> About Us</p>
+                <h2 class="section-title">Where Every Celebration <span class="gradient-text">Becomes Art</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-wrapper" data-aos="fade-right" data-aos-delay="200">
+                    <div class="about-image-frame">
+                        <div class="about-img-placeholder">
+                            <i class="fas fa-camera-retro"></i>
+                            <p>10+ Years of Excellence</p>
+                        </div>
+                        <div class="about-image-badge">
+                            <span class="badge-number">500+</span>
+                            <span class="badge-text">Events Captured</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left" data-aos-delay="400">
+                    <h3 class="about-heading">We Don't Just Capture Moments — <em>We Immortalize Emotions</em></h3>
+                    <p class="about-text">
+                        At <strong>Eternal Moments</strong>, we believe every love story deserves to be told with passion, artistry, and reverence for tradition. From the vibrant colors of a <strong>Haldi ceremony</strong> to the sacred vows of a <strong>Church wedding</strong>, from the joyous beats of a <strong>Sangeet night</strong> to the spiritual grace of an <strong>Anand Karaj</strong> — we are there, capturing every tear of joy, every burst of laughter.
+                    </p>
+                    <p class="about-text">
+                        We serve families of <strong>all religions and cultures</strong> with equal dedication, because love knows no boundaries. Our team of passionate photographers, videographers, and planners brings over a decade of experience in turning your special day into an eternal memory.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon"><i class="fas fa-globe"></i></div>
+                            <div>
+                                <h4>All Cultures</h4>
+                                <p>Hindu, Muslim, Christian, Sikh, Buddhist &amp; more</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon"><i class="fas fa-award"></i></div>
+                            <div>
+                                <h4>Award Winning</h4>
+                                <p>Recognized for excellence in event photography</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+                            <div>
+                                <h4>End-to-End</h4>
+                                <p>From planning to execution, we handle it all</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== SERVICES SECTION ======================== -->
+    <section id="services" class="services-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle"><span class="subtitle-icon"><i class="fas fa-star"></i></span> Our Services</p>
+                <h2 class="section-title">What We <span class="gradient-text">Offer</span></h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card tilt-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3 class="service-title">Photography</h3>
+                    <p class="service-desc">Cinematic wedding &amp; event photography that captures every emotion in stunning detail.</p>
+                    <div class="service-card-shine"></div>
+                </div>
+                <div class="service-card tilt-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Videography</h3>
+                    <p class="service-desc">4K cinematic films that tell your love story with breathtaking visuals and editing.</p>
+                    <div class="service-card-shine"></div>
+                </div>
+                <div class="service-card tilt-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="service-title">Décor &amp; Design</h3>
+                    <p class="service-desc">Bespoke venue decoration &amp; styling that transforms spaces into magical settings.</p>
+                    <div class="service-card-shine"></div>
+                </div>
+                <div class="service-card tilt-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3 class="service-title">Event Planning</h3>
+                    <p class="service-desc">Full-service event planning &amp; coordination so you enjoy every moment stress-free.</p>
+                    <div class="service-card-shine"></div>
+                </div>
+                <div class="service-card tilt-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="service-title">Catering</h3>
+                    <p class="service-desc">Multi-cuisine catering services tailored to your cultural preferences and guest count.</p>
+                    <div class="service-card-shine"></div>
+                </div>
+                <div class="service-card tilt-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-icon-wrap">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3 class="service-title">Entertainment</h3>
+                    <p class="service-desc">DJs, live bands, choreography, and entertainment packages for the perfect celebration.</p>
+                    <div class="service-card-shine"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== COLLECTIONS / PORTFOLIO SECTION ======================== -->
+    <section id="collections" class="collections-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle"><span class="subtitle-icon"><i class="fas fa-images"></i></span> Our Collections</p>
+                <h2 class="section-title">Celebrations Across <span class="gradient-text">Every Culture</span></h2>
+                <p class="section-desc">We proudly serve families of all religions and traditions. Browse our work by category.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-bar" data-aos="fade-up" data-aos-delay="200">
+                <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+
+                <span class="filter-divider">Indian</span>
+                <button class="filter-btn" data-filter="haldi" id="filter-haldi">🌼 Haldi</button>
+                <button class="filter-btn" data-filter="mehndi" id="filter-mehndi">🤲 Mehndi</button>
+                <button class="filter-btn" data-filter="sangeet" id="filter-sangeet">💃 Sangeet</button>
+                <button class="filter-btn" data-filter="hindu-wedding" id="filter-hindu-wedding">🪔 Hindu Wedding</button>
+                <button class="filter-btn" data-filter="reception" id="filter-reception">🎉 Reception</button>
+
+                <span class="filter-divider">Multi-Faith</span>
+                <button class="filter-btn" data-filter="christian" id="filter-christian">⛪ Christian</button>
+                <button class="filter-btn" data-filter="muslim" id="filter-muslim">🕌 Muslim Nikah</button>
+                <button class="filter-btn" data-filter="sikh" id="filter-sikh">🙏 Sikh</button>
+                <button class="filter-btn" data-filter="buddhist" id="filter-buddhist">☸️ Buddhist</button>
+
+                <span class="filter-divider">Events</span>
+                <button class="filter-btn" data-filter="destination" id="filter-destination">🏖️ Destination</button>
+                <button class="filter-btn" data-filter="birthday" id="filter-birthday">🎂 Birthday</button>
+                <button class="filter-btn" data-filter="engagement" id="filter-engagement">💍 Engagement</button>
+                <button class="filter-btn" data-filter="anniversary" id="filter-anniversary">🎊 Anniversary</button>
+                <button class="filter-btn" data-filter="baby-shower" id="filter-baby-shower">👶 Baby Shower</button>
+                <button class="filter-btn" data-filter="corporate" id="filter-corporate">🏢 Corporate</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid" id="portfolio-grid">
+
+                <!-- HALDI -->
+                <div class="portfolio-item" data-category="haldi" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #f6d365, #fda085);">
+                        <div class="portfolio-img-content"><i class="fas fa-sun"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Haldi Ceremony</span>
+                        <h3>Golden Blessings</h3>
+                        <p>Turmeric ritual captured in warm tones</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="haldi" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #f7ce68, #fbab7e);">
+                        <div class="portfolio-img-content"><i class="fas fa-hand-sparkles"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Haldi Ceremony</span>
+                        <h3>Sunshine Celebration</h3>
+                        <p>Joyous haldi smearing rituals</p>
+                    </div>
+                </div>
+
+                <!-- MEHNDI -->
+                <div class="portfolio-item" data-category="mehndi" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+                        <div class="portfolio-img-content"><i class="fas fa-hand-holding-heart"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Mehndi Night</span>
+                        <h3>Henna Artistry</h3>
+                        <p>Intricate bridal mehndi designs</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="mehndi" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #c471ed, #f64f59);">
+                        <div class="portfolio-img-content"><i class="fas fa-paint-brush"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Mehndi Night</span>
+                        <h3>Royal Mehndi</h3>
+                        <p>Traditional mehndi ceremony moments</p>
+                    </div>
+                </div>
+
+                <!-- SANGEET -->
+                <div class="portfolio-item" data-category="sangeet" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #ff6a88, #ff99ac);">
+                        <div class="portfolio-img-content"><i class="fas fa-music"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Sangeet Night</span>
+                        <h3>Dance &amp; Music</h3>
+                        <p>Electrifying performances on stage</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="sangeet" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        <div class="portfolio-img-content"><i class="fas fa-microphone"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Sangeet Night</span>
+                        <h3>Rhythm of Love</h3>
+                        <p>Family dance performances captured</p>
+                    </div>
+                </div>
+
+                <!-- HINDU WEDDING -->
+                <div class="portfolio-item portfolio-item-wide" data-category="hindu-wedding" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #c9956b, #8c3a4b);">
+                        <div class="portfolio-img-content"><i class="fas fa-fire"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Hindu Wedding</span>
+                        <h3>Sacred Pheras</h3>
+                        <p>Seven rounds around the holy fire</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="hindu-wedding" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #d4a373, #a0522d);">
+                        <div class="portfolio-img-content"><i class="fas fa-om"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Hindu Wedding</span>
+                        <h3>Mandap Dreams</h3>
+                        <p>Beautiful mandap ceremony moments</p>
+                    </div>
+                </div>
+
+                <!-- RECEPTION -->
+                <div class="portfolio-item" data-category="reception" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        <div class="portfolio-img-content"><i class="fas fa-glass-cheers"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Reception</span>
+                        <h3>Grand Gala</h3>
+                        <p>Stunning reception décor and moments</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="reception" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        <div class="portfolio-img-content"><i class="fas fa-champagne-glasses"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Reception</span>
+                        <h3>Royal Reception</h3>
+                        <p>Elegant celebration with grandeur</p>
+                    </div>
+                </div>
+
+                <!-- CHRISTIAN WEDDING -->
+                <div class="portfolio-item portfolio-item-wide" data-category="christian" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #ffecd2, #fcb69f);">
+                        <div class="portfolio-img-content"><i class="fas fa-church"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Christian Wedding</span>
+                        <h3>Chapel Vows</h3>
+                        <p>Sacred church ceremony &amp; vows exchange</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="christian" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #fff1eb, #ace0f9);">
+                        <div class="portfolio-img-content"><i class="fas fa-cross"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Christian Wedding</span>
+                        <h3>White Wedding</h3>
+                        <p>Classic white gown ceremony elegance</p>
+                    </div>
+                </div>
+
+                <!-- MUSLIM NIKAH -->
+                <div class="portfolio-item" data-category="muslim" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #13547a, #80d0c7);">
+                        <div class="portfolio-img-content"><i class="fas fa-mosque"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Muslim Nikah</span>
+                        <h3>Nikah Ceremony</h3>
+                        <p>Beautiful Islamic wedding traditions</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="muslim" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #0f9b8e, #96deda);">
+                        <div class="portfolio-img-content"><i class="fas fa-star-and-crescent"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Muslim Nikah</span>
+                        <h3>Walima Feast</h3>
+                        <p>Grand walima reception celebration</p>
+                    </div>
+                </div>
+
+                <!-- SIKH WEDDING -->
+                <div class="portfolio-item" data-category="sikh" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #f5af19, #f12711);">
+                        <div class="portfolio-img-content"><i class="fas fa-place-of-worship"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Sikh Wedding</span>
+                        <h3>Anand Karaj</h3>
+                        <p>Gurudwara ceremony in divine light</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="sikh" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #fc4a1a, #f7b733);">
+                        <div class="portfolio-img-content"><i class="fas fa-khanda"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Sikh Wedding</span>
+                        <h3>Lavan Pheras</h3>
+                        <p>Sacred four rounds around Guru Granth Sahib</p>
+                    </div>
+                </div>
+
+                <!-- BUDDHIST WEDDING -->
+                <div class="portfolio-item" data-category="buddhist" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #89f7fe, #66a6ff);">
+                        <div class="portfolio-img-content"><i class="fas fa-dharmachakra"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Buddhist Wedding</span>
+                        <h3>Peaceful Union</h3>
+                        <p>Serene Buddhist ceremony with blessings</p>
+                    </div>
+                </div>
+
+                <!-- DESTINATION WEDDING -->
+                <div class="portfolio-item portfolio-item-wide" data-category="destination" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #00c6fb, #005bea);">
+                        <div class="portfolio-img-content"><i class="fas fa-umbrella-beach"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Destination Wedding</span>
+                        <h3>Beach Paradise</h3>
+                        <p>Beachside vows under golden sunset</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="destination" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #e0c3fc, #8ec5fc);">
+                        <div class="portfolio-img-content"><i class="fas fa-castle"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Destination Wedding</span>
+                        <h3>Palace Royale</h3>
+                        <p>Royal palace wedding grandeur</p>
+                    </div>
+                </div>
+
+                <!-- BIRTHDAY -->
+                <div class="portfolio-item" data-category="birthday" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #f43b47, #453a94);">
+                        <div class="portfolio-img-content"><i class="fas fa-birthday-cake"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Birthday</span>
+                        <h3>Birthday Bash</h3>
+                        <p>Themed birthday celebrations</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="birthday" data-aos="zoom-in" data-aos-delay="150">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #ff758c, #ff7eb3);">
+                        <div class="portfolio-img-content"><i class="fas fa-cake-candles"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Birthday</span>
+                        <h3>Kids Party</h3>
+                        <p>Fun-filled children's birthday events</p>
+                    </div>
+                </div>
+
+                <!-- ENGAGEMENT -->
+                <div class="portfolio-item" data-category="engagement" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #ee9ca7, #ffdde1);">
+                        <div class="portfolio-img-content"><i class="fas fa-ring"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Engagement</span>
+                        <h3>Ring Ceremony</h3>
+                        <p>The magical moment of saying yes</p>
+                    </div>
+                </div>
+
+                <!-- ANNIVERSARY -->
+                <div class="portfolio-item" data-category="anniversary" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #c79081, #dfa579);">
+                        <div class="portfolio-img-content"><i class="fas fa-heart-circle-check"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Anniversary</span>
+                        <h3>Years of Love</h3>
+                        <p>Celebrating milestones of togetherness</p>
+                    </div>
+                </div>
+
+                <!-- BABY SHOWER -->
+                <div class="portfolio-item" data-category="baby-shower" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">
+                        <div class="portfolio-img-content"><i class="fas fa-baby"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Baby Shower</span>
+                        <h3>Little Blessings</h3>
+                        <p>Welcoming the newest family member</p>
+                    </div>
+                </div>
+
+                <!-- CORPORATE -->
+                <div class="portfolio-item" data-category="corporate" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="portfolio-img" style="background: linear-gradient(135deg, #2c3e50, #4ca1af);">
+                        <div class="portfolio-img-content"><i class="fas fa-building"></i></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Corporate</span>
+                        <h3>Corporate Gala</h3>
+                        <p>Professional event coverage &amp; management</p>
+                    </div>
+                </div>
+
+            </div><!-- /portfolio-grid -->
+        </div>
+    </section>
+
+    <!-- ======================== STATS SECTION ======================== -->
+    <section id="stats" class="stats-section">
+        <div class="stats-overlay"></div>
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-icon"><i class="fas fa-camera-retro"></i></div>
+                    <h3 class="stat-number" data-target="500">0</h3>
+                    <p class="stat-label">Events Captured</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-icon"><i class="fas fa-heart"></i></div>
+                    <h3 class="stat-number" data-target="350">0</h3>
+                    <p class="stat-label">Happy Couples</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+                    <h3 class="stat-number" data-target="25">0</h3>
+                    <p class="stat-label">Awards Won</p>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p class="stat-label">Team Members</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== TESTIMONIALS SECTION ======================== -->
+    <section id="testimonials" class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle"><span class="subtitle-icon"><i class="fas fa-quote-left"></i></span> Testimonials</p>
+                <h2 class="section-title">What Our Clients <span class="gradient-text">Say</span></h2>
+            </div>
+            <div class="testimonial-carousel" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-track" id="testimonial-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Eternal Moments made our Haldi and Mehndi ceremonies absolutely magical. The photos captured every emotion so beautifully. We can't stop looking at our wedding album!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Priya &amp; Rahul Sharma</h4>
+                                <p>Hindu Wedding, Jaipur</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"They understood our Christian traditions perfectly. The church ceremony photos were divine, and the reception coverage was phenomenal. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Sarah &amp; David Fernandes</h4>
+                                <p>Christian Wedding, Goa</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Our Nikah was captured with such grace and respect for our traditions. The team was professional, punctual, and incredibly creative. A truly memorable experience."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Ayesha &amp; Faizan Khan</h4>
+                                <p>Muslim Nikah, Lucknow</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Our Anand Karaj at the Gurudwara was beautifully documented. Every ritual, every emotion was captured perfectly. The cinematic video brought tears of joy to our families."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Jasmine &amp; Harpreet Singh</h4>
+                                <p>Sikh Wedding, Amritsar</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"We had a destination wedding in Udaipur and Eternal Moments exceeded all expectations. The palace backdrop, the drone shots, the candid moments — everything was perfect!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4>Meera &amp; Arjun Patel</h4>
+                                <p>Destination Wedding, Udaipur</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button id="carousel-prev" class="carousel-btn" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+                    <div class="carousel-dots" id="carousel-dots"></div>
+                    <button id="carousel-next" class="carousel-btn" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== CONTACT SECTION ======================== -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle"><span class="subtitle-icon"><i class="fas fa-envelope"></i></span> Get In Touch</p>
+                <h2 class="section-title">Let's Create Your <span class="gradient-text">Dream Event</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right" data-aos-delay="200">
+                    <div class="contact-info-card">
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@eternalmoments.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+                            <div>
+                                <h4>Studio</h4>
+                                <p>123 Wedding Lane, New Delhi, India</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>Mon–Sat: 10 AM – 8 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" class="social-icon" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <form id="contact-form" class="contact-form" data-aos="fade-left" data-aos-delay="400">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="form-name" required>
+                            <label for="form-name">Your Name</label>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="form-email" required>
+                            <label for="form-email">Email Address</label>
+                            <span class="form-line"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="tel" id="form-phone" required>
+                            <label for="form-phone">Phone Number</label>
+                            <span class="form-line"></span>
+                        </div>
+                        <div class="form-group">
+                            <select id="form-event" required>
+                                <option value="" disabled selected></option>
+                                <option value="hindu-wedding">Hindu Wedding</option>
+                                <option value="christian-wedding">Christian Wedding</option>
+                                <option value="muslim-nikah">Muslim Nikah</option>
+                                <option value="sikh-wedding">Sikh Wedding</option>
+                                <option value="buddhist-wedding">Buddhist Wedding</option>
+                                <option value="destination-wedding">Destination Wedding</option>
+                                <option value="haldi">Haldi Ceremony</option>
+                                <option value="mehndi">Mehndi Ceremony</option>
+                                <option value="sangeet">Sangeet Night</option>
+                                <option value="reception">Reception</option>
+                                <option value="engagement">Engagement</option>
+                                <option value="birthday">Birthday Party</option>
+                                <option value="anniversary">Anniversary</option>
+                                <option value="baby-shower">Baby Shower</option>
+                                <option value="corporate">Corporate Event</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <label for="form-event">Event Type</label>
+                            <span class="form-line"></span>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <textarea id="form-message" rows="4" required></textarea>
+                        <label for="form-message">Tell Us About Your Dream Event</label>
+                        <span class="form-line"></span>
+                    </div>
+                    <button type="submit" id="form-submit" class="btn btn-primary magnetic-btn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer id="footer" class="footer-section">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#hero" class="footer-logo">
+                            <span class="logo-icon"><i class="fas fa-heart"></i></span>
+                            <span class="logo-text">Eternal<span class="logo-highlight">Moments</span></span>
+                        </a>
+                        <p>Capturing love stories across every culture, tradition, and celebration. Your moments, our passion — forever eternal.</p>
+                    </div>
+                    <div class="footer-links-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#collections">Collections</a></li>
+                            <li><a href="#testimonials">Testimonials</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-col">
+                        <h4>Our Services</h4>
+                        <ul>
+                            <li><a href="#services">Photography</a></li>
+                            <li><a href="#services">Videography</a></li>
+                            <li><a href="#services">Décor &amp; Design</a></li>
+                            <li><a href="#services">Event Planning</a></li>
+                            <li><a href="#services">Catering</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-col">
+                        <h4>Collections</h4>
+                        <ul>
+                            <li><a href="#collections">Hindu Weddings</a></li>
+                            <li><a href="#collections">Christian Weddings</a></li>
+                            <li><a href="#collections">Muslim Nikah</a></li>
+                            <li><a href="#collections">Sikh Weddings</a></li>
+                            <li><a href="#collections">All Events</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Eternal Moments. All rights reserved. Crafted with <i class="fas fa-heart" style="color: var(--primary);"></i> for every celebration.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======================== BACK TO TOP ======================== -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- AOS Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
